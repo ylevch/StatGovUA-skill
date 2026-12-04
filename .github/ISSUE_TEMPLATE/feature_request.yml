@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement to Ukrstat discovery or retrieval
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Retrieval problem or use case
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and example
+      description: Include relevant public dataset IDs or documentation if available.
+    validations:
+      required: true

@@ -1,0 +1,391 @@
+{
+  "meta": {},
+  "data": {
+    "dataSets": [
+      {
+        "structure": 0,
+        "action": "Replace",
+        "attributes": [
+          [
+            {
+              "uk": "1. Дані наведені по підприємствах, які займаються сільськогосподарським виробництвом і мають понад 200 га сільськогосподарських угідь та/або: площі закритого ґрунту від 5 га; обсягу виробництва грибів від 100 тонн; понад 100 голів великої рогатої худоби, овець, кіз; від 200 голів свиней; від 5000 голів птиці свійської всіх видів (для фермерських господарств – більше 1000 га сільськогосподарських угідь та/або: площі закритого ґрунту від 5 га; які утримують від 500 голів великої рогатої худоби, овець, кіз; від 1000 голів свиней; від 25000 голів птиці свійської всіх видів), або які займаються переробленням власно виробленої птиці свійської всіх видів та утримують від 5000 голів птиці всіх видів (для фермерських господарств – від 25000 голів птиці свійської всіх видів) і середня кількість працівників становить 10 і більше осіб. 2. За 2014-2021 роки / За 2014-2021 роки та січень, лютий 2022 року дані наведено без урахування тимчасово окупованої території Автономної Республіки Крим, м. Севастополя та частини тимчасово окупованих територій у Донецькій та Луганській областях. Починаючи з 2022 року / Починаючи з березня 2022 року / Починаючи з І кварталу 2022 року дані наведено без урахування тимчасово окупованих російською федерацією територій та частини територій, на яких ведуться (велися) бойові дії.",
+              "en": "1. Data are given for Enterprises that engaged in agricultural production and have more than 200 ha of agricultural lands and/or: greenhouses' area from 5 ha; mushrooms production over 100 tonnes; over 100 heads of cattle, sheep, goats; from 200 heads of pigs; over 5000 heads of poultry of all species (for private farms - over 1000 ha agricultural lands and/or: greenhouses' area from 5 ha; which keep from 500 heads of cattle, sheep, goats; from 1000 heads of pigs; from 25000 heads of poultry of all species) or which engaged in the processing of all species of self-produced poultry and keep from 5000 heads of poultry of all species (for private farms - from 25000 heads of poultry of all species) and the average number of employees is 10 or more people. 2. Data for 2014-2021 / Data for 2014-2021, January, February 2022 exclude the temporarily occupied territories of the Autonomous Republic of Crimea, the city of Sevastopol and a part of temporarily occupied territories in the Donetsk and Luhansk regions. Beginning from 2022 / Beginning from March 2022 / Beginning from the 1st quarter of 2022 data exclude the territories which are temporarily occupied by the russian federation and part of territories where the military actions are/were conducted."
+            }
+          ],
+          [
+            "2.03.07.14"
+          ],
+          [
+            {
+              "uk": "Україна, регіони, райони",
+              "en": "Ukraine, regions, districts"
+            }
+          ],
+          [
+            {
+              "uk": "річна, квартальна, місячна",
+              "en": "annual, quarterly, monthly"
+            }
+          ],
+          [
+            {
+              "uk": "несуцільне",
+              "en": "incomplete"
+            }
+          ],
+          [
+            {
+              "uk": "ДСС запроваджено в 1990 році",
+              "en": "SSO was introduced in 1990"
+            }
+          ],
+          [
+            "28.09.2026"
+          ],
+          [
+            "27.10.2026"
+          ],
+          [
+            {
+              "uk": "кількість продукції сільського господарства, реалізованої підприємствами; кількість продукції сільського господарства, реалізованої господарствами населення; середня ціна продукції сільського господарства, реалізованої підприємствами; середня ціна продукції сільського господарства, реалізованої господарствами населення; кількість продукції сільського господарства, що є у наявності у підприємств; загальна потужність одночасного зберігання зерна і насіння у підприємств; вартість продукції сільського господарства, реалізованої підприємствами; індекси цін продукції сільського господарства, реалізованої підприємствами; індекси цін продукції сільського господарства, реалізованої господарствами населення; індекси фізичного обсягу продукції сільського господарства, реалізованої підприємствами; індекси фізичного обсягу продукції сільського господарства, реалізованої господарствами населення",
+              "en": "number of agricultural products sold by enterprises; number of agricultural products sold by households; average prices of agricultural products sold by enterprises; average prices of agricultural products sold by households; number of agricultural products available at enterprises; total сapaсіty of sіmultaneous storage of graіn and seeds at enterprіses; value of agricultural products sold by enterprises; prісe іndex for agrісultural produсtіon sold by enterprіses; prісe іndex for agrісultural produсtіon, sold by households; index of physical volume of agricultural products, sold by enterprises; index of physісal volume of agrісultural produсts, sold by households"
+            }
+          ]
+        ],
+        "series": {
+          "0:0:0:0:0": {
+            "attributes": [
+              0,
+              0,
+              0,
+              null
+            ],
+            "observations": {
+              "0": [
+                "5336.2"
+              ],
+              "1": [
+                "5410.8"
+              ],
+              "2": [
+                "5430.4"
+              ],
+              "3": [
+                "5504.9"
+              ],
+              "4": [
+                "5603.7"
+              ],
+              "5": [
+                "5728"
+              ],
+              "6": [
+                "5956.2"
+              ],
+              "7": [
+                "6199.4"
+              ],
+              "8": [
+                "6328.6"
+              ],
+              "9": [
+                "6444"
+              ],
+              "10": [
+                "6526.3"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "structures": [
+      {
+        "dataSets": [
+          0
+        ],
+        "links": [
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SSSU:DF_SALE_AGR_PROD_BY_ENTRPRS_HSHLD(13.0.5)",
+            "title": "Dataflow"
+          },
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SSSU:DSD_SALE_AGR_PROD_BY_ENTRPRS_HSHLD(10.0.0)",
+            "title": "DataStructureDefinition"
+          }
+        ],
+        "dimensions": {
+          "series": [
+            {
+              "id": "INDICATOR",
+              "keyPosition": 0,
+              "roles": [],
+              "values": [
+                {
+                  "id": "APRI_AGR_OUT_ENT_APRC"
+                }
+              ]
+            },
+            {
+              "id": "REGION",
+              "keyPosition": 1,
+              "roles": [],
+              "values": [
+                {
+                  "id": "UA00000000000000000"
+                }
+              ]
+            },
+            {
+              "id": "BASE_PERIOD",
+              "keyPosition": 2,
+              "roles": [],
+              "values": [
+                {
+                  "id": "_Z"
+                }
+              ]
+            },
+            {
+              "id": "AGRICULTURAL_PRODUCT_TYPE",
+              "keyPosition": 3,
+              "roles": [],
+              "values": [
+                {
+                  "id": "WHEAT"
+                }
+              ]
+            },
+            {
+              "id": "FREQ",
+              "keyPosition": 4,
+              "roles": [],
+              "values": [
+                {
+                  "id": "M"
+                }
+              ]
+            }
+          ],
+          "observation": [
+            {
+              "id": "TIME_PERIOD",
+              "keyPosition": 5,
+              "values": [
+                {
+                  "value": "2024-M01"
+                },
+                {
+                  "value": "2024-M02"
+                },
+                {
+                  "value": "2024-M03"
+                },
+                {
+                  "value": "2024-M04"
+                },
+                {
+                  "value": "2024-M05"
+                },
+                {
+                  "value": "2024-M06"
+                },
+                {
+                  "value": "2024-M07"
+                },
+                {
+                  "value": "2024-M08"
+                },
+                {
+                  "value": "2024-M09"
+                },
+                {
+                  "value": "2024-M10"
+                },
+                {
+                  "value": "2024-M11"
+                }
+              ]
+            }
+          ]
+        },
+        "measures": {
+          "observation": [
+            {
+              "id": "OBS_VALUE",
+              "roles": []
+            }
+          ]
+        },
+        "attributes": {
+          "dataSet": [
+            {
+              "id": "NOTES_DS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_CODE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "TERRITORIAL_COVERAGE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "FREQUENCIES",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_TYPE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DYNAMICS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "UPDATED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "NEXT_UPDATE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "MAIN_INDICATORS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            }
+          ],
+          "series": [
+            {
+              "id": "UNITS_OF_MEASURE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BASE_PERIOD",
+                  "AGRICULTURAL_PRODUCT_TYPE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "1090"
+                }
+              ]
+            },
+            {
+              "id": "SCALE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BASE_PERIOD",
+                  "AGRICULTURAL_PRODUCT_TYPE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "0"
+                }
+              ]
+            },
+            {
+              "id": "DECIMALS_DISPLAYED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BASE_PERIOD",
+                  "AGRICULTURAL_PRODUCT_TYPE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "1"
+                }
+              ]
+            },
+            {
+              "id": "NOTES_TS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BASE_PERIOD",
+                  "AGRICULTURAL_PRODUCT_TYPE",
+                  "FREQ"
+                ]
+              }
+            }
+          ],
+          "observation": [
+            {
+              "id": "OBS_FLAG",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            },
+            {
+              "id": "NOTES_OBS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            }
+          ]
+        },
+        "annotations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a retrieval, metadata, or helper problem
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or agent request
+      description: Remove private paths and any secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and source
+      description: Python version, OS, flow/DSD versions, retrieval date, public request URL, and error/status if available.
+    validations:
+      required: true

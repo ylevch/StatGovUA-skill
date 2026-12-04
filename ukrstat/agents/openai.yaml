@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ukrstat SDMX"
+  short_description: "Find and download labelled Ukrainian statistics"
+  default_prompt: "Use $ukrstat to find relevant datasets and save labelled data with source metadata."

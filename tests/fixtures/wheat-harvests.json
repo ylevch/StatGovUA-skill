@@ -1,0 +1,414 @@
+{
+  "meta": {},
+  "data": {
+    "dataSets": [
+      {
+        "structure": 0,
+        "action": "Replace",
+        "attributes": [
+          [
+            {
+              "uk": "За 2015-2021 роки дані наведено без урахування тимчасово окупованої території Автономної Республіки Крим, м. Севастополя та частини тимчасово окупованих територій у Донецькій та Луганській областях. Починаючи з 2022 року дані наведено без урахування тимчасово окупованих російською федерацією територій та частини територій, на яких ведуться (велися) бойові дії.",
+              "en": "Data for 2015-2021 exclude the temporarily occupied territories of the Autonomous Republic of Crimea, the city of Sevastopol and a part of temporarily occupied territories in the Donetsk and Luhansk regions. Beginning from 2022 data exclude the territories which are temporarily occupied by the russian federation and part of territories where the military actions are/were conducted."
+            }
+          ],
+          [
+            "2.03.07.03"
+          ],
+          [
+            {
+              "uk": "Україна, регіони, райони",
+              "en": "Ukraine, regions, districts"
+            }
+          ],
+          [
+            {
+              "uk": "річна",
+              "en": "annual"
+            }
+          ],
+          [
+            {
+              "uk": "несуцільне",
+              "en": "incomplete"
+            }
+          ],
+          [
+            {
+              "uk": "ДСС запроваджено з 1991 року",
+              "en": "SSO has been introduced since 1991"
+            }
+          ],
+          [
+            "24.07.2026"
+          ],
+          [
+            "23.07.2027"
+          ],
+          [
+            {
+              "uk": "площа сільськогосподарських угідь, яка була у власності та користуванні; площі, на яких проведено агротехнічні роботи; площа закритого ґрунту, яка використовувалася для вирощування сільськогосподарських культур; площа зібрана однорічних і дворічних сільськогосподарських культур; площа культур багаторiчних, посаджених у звітному році; площа багаторічних насаджень; площа посівна однорічних і дворічних сільськогосподарських культур; площа посівна уточнена однорічних і дворічних сільськогосподарських культур; площа, з якої було викопано посадковий матеріал та культури квітково-декоративні, придатні для подальшого використання, реалізації; кількість підприємств; обсяг виробництва (валовий збір) однорічних і дворічних сільськогосподарських культур; обсяг виробництва сільськогосподарських культур на одну особу; обсяг виробництва (валовий збір) багаторічних культур із загальної площі насаджень; кількість одержаного посадкового матеріалу та культур квітково-декоративних, придатних для подальшого використання, реалізації; урожайність однорічних і дворічних сільськогосподарських культур; урожайність багаторічних культур із загальної площі насаджень",
+              "en": "the area of agricultural land that was owned and used; areas on which agrotechnical works were carried out; the area оf greenhouses soil that was used for аgricultural crops; harvested area of one-year and two-year agricultural crops; area of perennial crops, planted in the reporting year; area of perennial plantings; planted area of one-year and two-year agricultural crops; planted area of one-year and two-year agricultural crops has been specified; the area from which planting material and flower and decorative crops were dug up, suitable for further use and sale; number of enterprises; volume of production (gross collection) of one-year and two-year agricultural crops; production volume of agricultural crops per capita; production volume (gross collection) of perennial crops; number of grown planting material and flowering-decorative cultures; yield of one-year and two-year agricultural crops; yield of perennial crops"
+            }
+          ]
+        ],
+        "series": {
+          "0:0:0:0:0:0:0:0:0": {
+            "attributes": [
+              0,
+              0,
+              0,
+              {
+                "uk": "Показники по підприємствах наведено включаючи фермерські господарства.",
+                "en": "Indicators for enterprises are given including farms."
+              }
+            ],
+            "observations": {
+              "0": [
+                "19683.1"
+              ],
+              "1": [
+                "256872.1"
+              ],
+              "2": [
+                "163587.3"
+              ],
+              "3": [
+                "173736"
+              ],
+              "4": [
+                "182046.8"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "structures": [
+      {
+        "dataSets": [
+          0
+        ],
+        "links": [
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SSSU:DF_AREA_HARVESTS_CROP_YIELD_A(2.0.1)",
+            "title": "Dataflow"
+          },
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SSSU:DSD_AREA_HARVESTS_CROP_YIELD(18.0.0)",
+            "title": "DataStructureDefinition"
+          }
+        ],
+        "dimensions": {
+          "series": [
+            {
+              "id": "INDICATOR",
+              "keyPosition": 0,
+              "roles": [],
+              "values": [
+                {
+                  "id": "VOL_AGRICULTURAL_CROP"
+                }
+              ]
+            },
+            {
+              "id": "REGION",
+              "keyPosition": 1,
+              "roles": [],
+              "values": [
+                {
+                  "id": "UA00000000000000000"
+                }
+              ]
+            },
+            {
+              "id": "BREAKDOWN_CATEGORY",
+              "keyPosition": 2,
+              "roles": [],
+              "values": [
+                {
+                  "id": "TYPE_AGRICULTURAL_CROP"
+                }
+              ]
+            },
+            {
+              "id": "BREAKDOWN",
+              "keyPosition": 3,
+              "roles": [],
+              "values": [
+                {
+                  "id": "C_0040"
+                }
+              ]
+            },
+            {
+              "id": "FARM_TYPE",
+              "keyPosition": 4,
+              "roles": [],
+              "values": [
+                {
+                  "id": "ENTERPRISES"
+                }
+              ]
+            },
+            {
+              "id": "LAND_TYPE",
+              "keyPosition": 5,
+              "roles": [],
+              "values": [
+                {
+                  "id": "LAND_ALL"
+                }
+              ]
+            },
+            {
+              "id": "SIZE_AREA",
+              "keyPosition": 6,
+              "roles": [],
+              "values": [
+                {
+                  "id": "_T"
+                }
+              ]
+            },
+            {
+              "id": "AGE",
+              "keyPosition": 7,
+              "roles": [],
+              "values": [
+                {
+                  "id": "_Z"
+                }
+              ]
+            },
+            {
+              "id": "FREQ",
+              "keyPosition": 8,
+              "roles": [],
+              "values": [
+                {
+                  "id": "A"
+                }
+              ]
+            }
+          ],
+          "observation": [
+            {
+              "id": "TIME_PERIOD",
+              "keyPosition": 9,
+              "values": [
+                {
+                  "value": "2020"
+                },
+                {
+                  "value": "2021"
+                },
+                {
+                  "value": "2022"
+                },
+                {
+                  "value": "2023"
+                },
+                {
+                  "value": "2024"
+                }
+              ]
+            }
+          ]
+        },
+        "measures": {
+          "observation": [
+            {
+              "id": "OBS_VALUE",
+              "roles": []
+            }
+          ]
+        },
+        "attributes": {
+          "dataSet": [
+            {
+              "id": "NOTES_DS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_CODE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "TERRITORIAL_COVERAGE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "FREQUENCIES",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_TYPE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DYNAMICS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "UPDATED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "NEXT_UPDATE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "MAIN_INDICATORS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            }
+          ],
+          "series": [
+            {
+              "id": "UNITS_OF_MEASURE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "2400"
+                }
+              ]
+            },
+            {
+              "id": "SCALE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "3"
+                }
+              ]
+            },
+            {
+              "id": "DECIMALS_DISPLAYED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "1"
+                }
+              ]
+            },
+            {
+              "id": "NOTES_TS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              }
+            }
+          ],
+          "observation": [
+            {
+              "id": "OBS_FLAG",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            },
+            {
+              "id": "NOTES_OBS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            }
+          ]
+        },
+        "annotations": []
+      }
+    ]
+  }
+}

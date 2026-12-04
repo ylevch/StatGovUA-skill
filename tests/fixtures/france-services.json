@@ -1,0 +1,383 @@
+{
+  "meta": {},
+  "data": {
+    "dataSets": [
+      {
+        "structure": 0,
+        "action": "Replace",
+        "attributes": [
+          [
+            {
+              "uk": "1. Квартальні (попередні) дані формуються наростаючим підсумком, остаточні - річні та щоквартальні дані, отримані за результатами щорічного перегляду попередніх даних (не пізніше ніж через шість місяців після звітного року).  2. В окремих випадках сума складових може не дорівнювати підсумку у зв’язку з округленням даних. 3. Дані за 2011-2021 роки дані наведено без урахування тимчасово окупованої території Автономної Республіки Крим, м. Севастополя та частини тимчасово окупованих територій у Донецькій та Луганській областях. Починаючи з І кварталу 2022 року дані наведено без урахування тимчасово окупованих російською федерацією територій та частини територій, на яких ведуться (велися) бойові дії.",
+              "en": "1.\tQuarterly (preliminary) data are formed by a cumulative total, final - annual and quarterly data obtained as a result of the annual review of previous data (no later than six months after the reporting year). 2. In some cases, the sum of the components may not be equal to the result due to rounding data. 3.\tData for 2011-2021 exclude the temporarily occupied territories of the Autonomous Republic of Crimea, the city of Sevastopol and a part of temporarily occupied territories in the Donetsk and Luhansk regions. Beginning from the 1st quarter of 2022 data exclude the territories which are temporarily occupied by the russian federation and part of territories where the military actions are/were conducted."
+            }
+          ],
+          [
+            "2.05.02.01"
+          ],
+          [
+            {
+              "uk": "Україна, регіони",
+              "en": "Ukraine, regions"
+            }
+          ],
+          [
+            {
+              "uk": "річна, квартальна",
+              "en": "annual, quarterly"
+            }
+          ],
+          [
+            {
+              "uk": "несуцільне",
+              "en": "incomplete"
+            }
+          ],
+          [
+            {
+              "uk": "ДСС запроваджено в 1996 році",
+              "en": "SSO was introduced in 1996"
+            }
+          ],
+          [
+            "19.08.2026"
+          ],
+          [
+            "31.05.2027"
+          ],
+          [
+            {
+              "uk": "експорт послуг; імпорт послуг",
+              "en": "export in services; import in services"
+            }
+          ]
+        ],
+        "series": {
+          "0:0:0:0:0": {
+            "attributes": [
+              0,
+              0,
+              0,
+              null
+            ],
+            "observations": {
+              "0": [
+                "182911.1"
+              ],
+              "1": [
+                "208485.2"
+              ],
+              "2": [
+                "154859.5"
+              ],
+              "3": [
+                "191098.7"
+              ],
+              "4": [
+                "212652.3"
+              ]
+            }
+          },
+          "1:0:0:0:0": {
+            "attributes": [
+              0,
+              0,
+              0,
+              null
+            ],
+            "observations": {
+              "0": [
+                "130556.2"
+              ],
+              "1": [
+                "183347.5"
+              ],
+              "2": [
+                "118221.4"
+              ],
+              "3": [
+                "94796.4"
+              ],
+              "4": [
+                "144464"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "structures": [
+      {
+        "dataSets": [
+          0
+        ],
+        "links": [
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SSSU:DF_FOREIGN_TRADE_SERVICES(12.0.0)",
+            "title": "Dataflow"
+          },
+          {
+            "urn": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SSSU:DSD_FOREIGN_TRADE_SERVICES(8.0.0)",
+            "title": "DataStructureDefinition"
+          }
+        ],
+        "dimensions": {
+          "series": [
+            {
+              "id": "INDICATOR",
+              "keyPosition": 0,
+              "roles": [],
+              "values": [
+                {
+                  "id": "EXPORT_SERVICE"
+                },
+                {
+                  "id": "IMPORT_SERVICE"
+                }
+              ]
+            },
+            {
+              "id": "REGION",
+              "keyPosition": 1,
+              "roles": [],
+              "values": [
+                {
+                  "id": "UA00000000000000000"
+                }
+              ]
+            },
+            {
+              "id": "SERVICE_TYPE",
+              "keyPosition": 2,
+              "roles": [],
+              "values": [
+                {
+                  "id": "_T"
+                }
+              ]
+            },
+            {
+              "id": "COUNTERPART_COUNTRY",
+              "keyPosition": 3,
+              "roles": [],
+              "values": [
+                {
+                  "id": "FRA"
+                }
+              ]
+            },
+            {
+              "id": "FREQ",
+              "keyPosition": 4,
+              "roles": [],
+              "values": [
+                {
+                  "id": "A"
+                }
+              ]
+            }
+          ],
+          "observation": [
+            {
+              "id": "TIME_PERIOD",
+              "keyPosition": 5,
+              "values": [
+                {
+                  "value": "2020"
+                },
+                {
+                  "value": "2021"
+                },
+                {
+                  "value": "2022"
+                },
+                {
+                  "value": "2023"
+                },
+                {
+                  "value": "2024"
+                }
+              ]
+            }
+          ]
+        },
+        "measures": {
+          "observation": [
+            {
+              "id": "OBS_VALUE",
+              "roles": []
+            }
+          ]
+        },
+        "attributes": {
+          "dataSet": [
+            {
+              "id": "NOTES_DS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_CODE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "TERRITORIAL_COVERAGE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "FREQUENCIES",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DSS_TYPE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "DYNAMICS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "UPDATED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "NEXT_UPDATE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            },
+            {
+              "id": "MAIN_INDICATORS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dataflow": {}
+              }
+            }
+          ],
+          "series": [
+            {
+              "id": "UNITS_OF_MEASURE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "SERVICE_TYPE",
+                  "COUNTERPART_COUNTRY",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "1120"
+                }
+              ]
+            },
+            {
+              "id": "SCALE",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "SERVICE_TYPE",
+                  "COUNTERPART_COUNTRY",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "3"
+                }
+              ]
+            },
+            {
+              "id": "DECIMALS_DISPLAYED",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "SERVICE_TYPE",
+                  "COUNTERPART_COUNTRY",
+                  "FREQ"
+                ]
+              },
+              "values": [
+                {
+                  "id": "1"
+                }
+              ]
+            },
+            {
+              "id": "NOTES_TS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "SERVICE_TYPE",
+                  "COUNTERPART_COUNTRY",
+                  "FREQ"
+                ]
+              }
+            }
+          ],
+          "observation": [
+            {
+              "id": "OBS_FLAG",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            },
+            {
+              "id": "NOTES_OBS",
+              "roles": [],
+              "isMandatory": false,
+              "relationship": {
+                "observation": {}
+              }
+            }
+          ]
+        },
+        "annotations": []
+      }
+    ]
+  }
+}

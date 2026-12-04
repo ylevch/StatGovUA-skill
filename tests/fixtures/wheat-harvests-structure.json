@@ -1,0 +1,1589 @@
+{
+  "codelists": [
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-08-23T07:45:33.009361Z"
+        }
+      ],
+      "id": "CL_SDMX_CODES",
+      "name": "SDMX codes for CodeList",
+      "names": {
+        "en": "SDMX codes for CodeList",
+        "uk": "Довідник  стандартних SDMX кодів"
+      },
+      "descriptions": {},
+      "version": "1.1.5",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.436958Z"
+        }
+      ],
+      "id": "CL_AREA_HARVESTS_CROP_YIELD_BREAKDOWN_CATEGORY",
+      "name": "Areas, gross harvests and crop yield breakdown categories codelist",
+      "names": {
+        "en": "Areas, gross harvests and crop yield breakdown categories codelist",
+        "uk": "Довідник категорій розрізів ДСС Площі, валові збори та урожайність сільськогосподарських культур"
+      },
+      "descriptions": {},
+      "version": "3.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "TYPE_AGRICULTURAL_CROP",
+          "name": "Type of agricultural crops",
+          "names": {
+            "en": "Type of agricultural crops",
+            "uk": "Вид сільськогосподарських культур"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "@SSSU",
+          "title": "Підстава для внесення змін",
+          "type": "CHANGE_REASON",
+          "value": "Редакційна правка: уточнення змісту Опис UK для термів _T, _U, _X та _Z",
+          "text": null,
+          "texts": {}
+        },
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-01-26T11:54:27.472785Z"
+        }
+      ],
+      "id": "CL_SDMX_CODES_UA",
+      "name": "Code list of SDMX codes ",
+      "names": {
+        "en": "Code list of SDMX codes ",
+        "uk": "Довідник стандартних SDMX кодів"
+      },
+      "description": "The Code Lists includes and describes standardized SDMX identifiers for directory extensions recommended by the \"Guidelines for the Creation and Management of SDMX Code Lists\"",
+      "descriptions": {
+        "en": "The Code Lists includes and describes standardized SDMX identifiers for directory extensions recommended by the \"Guidelines for the Creation and Management of SDMX Code Lists\"",
+        "uk": "Довідник включає та описує стандартизовані SDMX ідентифікатори для розширення  довідників, рекомендовані керівництвом \"Guidelines for the Creation and Management of SDMX Code Lists\""
+      },
+      "version": "1.0.1",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-11-11T13:38:49.788169Z"
+        }
+      ],
+      "id": "CL_SIZE_AREA",
+      "name": "Size of the area",
+      "names": {
+        "en": "Size of the area",
+        "uk": "Розмір площі"
+      },
+      "descriptions": {},
+      "version": "1.4.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [
+            {
+              "id": "AUTO_HIDE"
+            }
+          ],
+          "id": "_T",
+          "name": "Total",
+          "names": {
+            "en": "Total",
+            "uk": "Усього"
+          },
+          "description": "Used for expressing totals",
+          "descriptions": {
+            "en": "Used for expressing totals",
+            "uk": "Використовується для вираження підсумків"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2025-08-27T06:46:52.318657Z"
+        }
+      ],
+      "id": "CL_AREA_HARVESTS_CROP_YIELD_BREAKDOWN",
+      "name": "Areas, gross harvests and crop yield breakdowns codelist",
+      "names": {
+        "en": "Areas, gross harvests and crop yield breakdowns codelist",
+        "uk": "Довідник розрізів ДСС Площі, валові збори та урожайність сільськогосподарських культур"
+      },
+      "descriptions": {},
+      "version": "4.0.1",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "C_0040",
+          "name": "Wheat",
+          "names": {
+            "en": "Wheat",
+            "uk": "Пшениця"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-01-26T18:40:43.441726Z"
+        }
+      ],
+      "id": "CL_SDMX_CODES",
+      "name": "SDMX codes for CodeList",
+      "names": {
+        "en": "SDMX codes for CodeList",
+        "uk": "Довідник  стандартних SDMX кодів"
+      },
+      "descriptions": {},
+      "version": "1.1.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "@SSSU",
+          "title": "Підстава для внесення змін",
+          "type": "CHANGE_REASON",
+          "value": "Наказ Міністерства розвитку громад та територій України \"Про внесення змін до Кодифікатора адміністративно-територіальних одиниць та територій територіальних громад\" № 1680  від 03.12.2025 ",
+          "text": null,
+          "texts": {},
+          "links": [
+            {
+              "uri": "https://mindev.gov.ua/storage/app/sites/1/uploaded-files/nakaz-minrozvitku-vid-03122025-no-1680.pdf"
+            }
+          ]
+        },
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-03-25T09:13:46.650852Z"
+        }
+      ],
+      "id": "CL_KATOTTG",
+      "name": "Codificator of administrative-territorial units and territories of territorial communities",
+      "names": {
+        "en": "Codificator of administrative-territorial units and territories of territorial communities",
+        "uk": "Кодифікатор адміністративно-територіальних одиниць та територій територіальних громад"
+      },
+      "description": "Codificator shows the administrative division of Ukraine and contains the codes of administrative-territorial units and territories of territorial communities",
+      "descriptions": {
+        "en": "Codificator shows the administrative division of Ukraine and contains the codes of administrative-territorial units and territories of territorial communities",
+        "uk": "Кодифікатор відображає адміністративний поділ України, містить коди адміністративно-територіальних одиниць та територій територіальних громад"
+      },
+      "version": "1.2.19",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "UA00000000000000000",
+          "name": "Ukraine",
+          "names": {
+            "en": "Ukraine",
+            "uk": "Україна"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2025-09-10T16:18:07.451965Z"
+        }
+      ],
+      "id": "CL_TYPE_FARM",
+      "name": "Farm types codelist",
+      "names": {
+        "en": "Farm types codelist",
+        "uk": "Довідник видів господарств"
+      },
+      "descriptions": {},
+      "version": "2.3.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "ENTERPRISES",
+          "name": "Еnterprises",
+          "names": {
+            "en": "Еnterprises",
+            "uk": "Підприємства"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "@SSSU",
+          "title": "Підстава для внесення змін",
+          "type": "CHANGE_REASON",
+          "value": "Довідник створено вперше"
+        },
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-01-26T11:54:27.506388Z"
+        }
+      ],
+      "id": "CL_OBS_FLAG",
+      "name": "Code list for observation flag",
+      "names": {
+        "en": "Code list for observation flag",
+        "uk": "Довідник спеціальних значень"
+      },
+      "description": "This code list provides coded information about the special flags of an observation, that can replace the observation value itself if filled in. The observation flag provides information on 1) confidentiality or 2) zero / close to zero values.",
+      "descriptions": {
+        "en": "This code list provides coded information about the special flags of an observation, that can replace the observation value itself if filled in. The observation flag provides information on 1) confidentiality or 2) zero / close to zero values.",
+        "uk": "Цей довідник надає кодовану інформацію про спеціальне значення, яке може замінити значення показника в спостереженні. Спеціальне значення надає інформацію про 1) конфіденційність або 2) нульові значення / значення, що наближаються до нуля."
+      },
+      "version": "1.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.083843Z"
+        }
+      ],
+      "id": "CL_PERENNIAL_PLANTATIONS_AGE",
+      "name": "Perennial plantations age codelist",
+      "names": {
+        "en": "Perennial plantations age codelist",
+        "uk": "Довідник віку багаторічних насаджень"
+      },
+      "descriptions": {},
+      "version": "1.1.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [
+            {
+              "id": "AUTO_HIDE"
+            }
+          ],
+          "id": "_Z",
+          "name": "Not applicable",
+          "names": {
+            "en": "Not applicable",
+            "uk": "Не застосовується"
+          },
+          "description": "Used in cases where the coding of a concept is technically required (dimension or mandatory attribute), but does not have a statistical meaning for a specific series or observation.",
+          "descriptions": {
+            "en": "Used in cases where the coding of a concept is technically required (dimension or mandatory attribute), but does not have a statistical meaning for a specific series or observation.",
+            "uk": "Використовується в тих випадках, коли кодування поняття технічно потрібно (розмірність або обов'язковий атрибут), але не має статистичного значення для конкретного ряду або спостереження."
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.474117Z"
+        }
+      ],
+      "id": "CL_TYPE_AREA",
+      "name": "Type of area",
+      "names": {
+        "en": "Type of area",
+        "uk": "Тип площі"
+      },
+      "descriptions": {},
+      "version": "1.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2025-08-22T19:22:38.190259Z"
+        }
+      ],
+      "id": "CL_TYPE_AGRICULTURAL_LAND",
+      "name": "Type of agricultural land",
+      "names": {
+        "en": "Type of agricultural land",
+        "uk": "Тип сільськогосподарських угідь"
+      },
+      "descriptions": {},
+      "version": "1.0.2",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-01-26T18:40:43.430926Z"
+        }
+      ],
+      "id": "CL_KATOTTG_CATEGORY",
+      "name": "Classification of object category in administrative-terrytorial units, terrytories and terrytorial communities",
+      "names": {
+        "en": "Classification of object category in administrative-terrytorial units, terrytories and terrytorial communities",
+        "uk": "Категорія об’єкта в КАТОТТГ (область, район, і.т.д.)"
+      },
+      "descriptions": {},
+      "version": "1.1.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-07-07T02:28:55.889147Z"
+        }
+      ],
+      "id": "CL_UNITS_OF_MEASURE",
+      "name": "Units of measure codelist",
+      "names": {
+        "en": "Units of measure codelist",
+        "uk": "Довідник одиниць вимірювання статистичних показників (ДОВ)"
+      },
+      "descriptions": {},
+      "version": "1.38.3",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "2400",
+          "name": "Hundredweight",
+          "names": {
+            "en": "Hundredweight",
+            "uk": "Центнер"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-08-23T07:45:33.028067Z"
+        }
+      ],
+      "id": "CL_CONFIDENTIALITY_STATUSES",
+      "name": "Довідник статусів конфіденційності",
+      "names": {
+        "en": "Довідник статусів конфіденційності"
+      },
+      "descriptions": {},
+      "version": "1.1.1",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T15:54:44.838804Z"
+        }
+      ],
+      "id": "CL_FREQ",
+      "name": "Frequency",
+      "names": {
+        "en": "Frequency",
+        "uk": "Періодичність"
+      },
+      "description": "This code list provides a set of values indicating the \"frequency\" of the data (e.g. weekly, monthly, quarterly). The concept “frequency” may refer to various stages in the production process, e.g. data collection or data dissemination. For example, a time series could be disseminated at annual frequency but the underlying data are compiled monthly. The code list is applicable for all different uses of \"frequency\". This code list was formally adopted on 4 December 2013. More information about and supporting material for this code list and SDMX code lists in general (e.g. list of generic codes for expressing general concepts like \"Total\", \"Unknown\", etc.; syntaxes for the creation of further codes; general guidelines for the creation of SDMX code lists) can be found at this address: https://sdmx.org/?page_id=4345.",
+      "descriptions": {
+        "en": "This code list provides a set of values indicating the \"frequency\" of the data (e.g. weekly, monthly, quarterly). The concept “frequency” may refer to various stages in the production process, e.g. data collection or data dissemination. For example, a time series could be disseminated at annual frequency but the underlying data are compiled monthly. The code list is applicable for all different uses of \"frequency\". This code list was formally adopted on 4 December 2013. More information about and supporting material for this code list and SDMX code lists in general (e.g. list of generic codes for expressing general concepts like \"Total\", \"Unknown\", etc.; syntaxes for the creation of further codes; general guidelines for the creation of SDMX code lists) can be found at this address: https://sdmx.org/?page_id=4345."
+      },
+      "version": "2.0.2",
+      "agencyID": "SDMX",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "A",
+          "name": "Annual",
+          "names": {
+            "en": "Annual",
+            "uk": "Річна"
+          },
+          "description": "To be used for data collected or disseminated every year.",
+          "descriptions": {
+            "en": "To be used for data collected or disseminated every year.",
+            "uk": "To be used for data collected or disseminated every year."
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "@SSSU",
+          "title": "Підстава для внесення змін",
+          "type": "CHANGE_REASON",
+          "value": "Відповідно до потреб статистичних спостережень та/або  змін у  довіднику - SDMX:CL_UNIT_MULT. ",
+          "links": [
+            {
+              "uri": "https://sdmx.org/wp-content/uploads/CL_UNIT_MULT_v1.1.docx"
+            }
+          ]
+        },
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-03-06T08:09:15.675344Z"
+        }
+      ],
+      "id": "CL_UNIT_MULT_UA",
+      "name": "Code List Unit Multiplier",
+      "names": {
+        "en": "Code List Unit Multiplier",
+        "uk": "Довідник розмірності"
+      },
+      "description": "Unified units of measurement units of statistical quantities",
+      "descriptions": {
+        "en": "Unified units of measurement units of statistical quantities",
+        "uk": "Уніфіковані одиниці розмірності одиниць вимірювання статистичних величин"
+      },
+      "version": "1.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "3",
+          "name": "Thousands",
+          "names": {
+            "en": "Thousands",
+            "uk": "Тисячі"
+          },
+          "description": "In scientific notation, expressed as ten raised to the power of three (10^3)",
+          "descriptions": {
+            "en": "In scientific notation, expressed as ten raised to the power of three (10^3)",
+            "uk": "десять у третьому степені (10^3)"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T15:54:44.849484Z"
+        }
+      ],
+      "id": "CL_DECIMALS",
+      "name": "Decimals",
+      "names": {
+        "en": "Decimals",
+        "uk": "Десяткові знаки"
+      },
+      "descriptions": {},
+      "version": "1.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "1",
+          "name": "One",
+          "names": {
+            "en": "One",
+            "uk": "Один"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.290094Z"
+        }
+      ],
+      "id": "CL_AREA_HARVESTS_CROP_YIELD_INDICATOR",
+      "name": "Areas, gross harvests and crop yield indicators codelist",
+      "names": {
+        "en": "Areas, gross harvests and crop yield indicators codelist",
+        "uk": "Довідник показників ДСС Площі, валові збори та урожайність сільськогосподарських культур"
+      },
+      "descriptions": {},
+      "version": "2.0.1",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "VOL_AGRICULTURAL_CROP",
+          "name": "Volume of production (gross collection) of one-year and two-year agricultural crops",
+          "names": {
+            "en": "Volume of production (gross collection) of one-year and two-year agricultural crops",
+            "uk": "Обсяг виробництва (валовий збір) однорічних і дворічних сільськогосподарських культур"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2025-08-22T19:22:38.141375Z"
+        }
+      ],
+      "id": "CL_TYPE_AGRICULTURAL_CROP",
+      "name": "Type of agricultural crops",
+      "names": {
+        "en": "Type of agricultural crops",
+        "uk": "Вид сільськогосподарських культур"
+      },
+      "descriptions": {},
+      "version": "1.7.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.063081Z"
+        }
+      ],
+      "id": "CL_LAND_TYPE",
+      "name": "Land types codelist",
+      "names": {
+        "en": "Land types codelist",
+        "uk": "Довідник типів землі"
+      },
+      "descriptions": {},
+      "version": "1.1.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [
+        {
+          "annotations": [],
+          "id": "LAND_ALL",
+          "name": "On all lands",
+          "names": {
+            "en": "On all lands",
+            "uk": "На всіх землях"
+          }
+        }
+      ],
+      "codelistExtensions": []
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.424494Z"
+        }
+      ],
+      "id": "CL_TYPE_PLANTS",
+      "name": "Type of plants",
+      "names": {
+        "en": "Type of plants",
+        "uk": "Вид рослин "
+      },
+      "descriptions": {},
+      "version": "1.0.0",
+      "agencyID": "SSSU",
+      "isPartial": false,
+      "codes": [],
+      "codelistExtensions": []
+    }
+  ],
+  "conceptSchemes": [
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2024-03-08T17:00:46.491840Z"
+        }
+      ],
+      "id": "CS_AREA_HARVESTS_CROP_YIELD",
+      "name": "Areas, gross harvests and crop yield (2.03.07.03)",
+      "names": {
+        "en": "Areas, gross harvests and crop yield (2.03.07.03)",
+        "uk": "Площі, валові збори та урожайність сільськогосподарських культур (2.03.07.03)"
+      },
+      "descriptions": {},
+      "version": "3.0.0",
+      "agencyID": "SSSU",
+      "concepts": [
+        {
+          "annotations": [],
+          "id": "INDICATOR",
+          "name": "Indicator",
+          "names": {
+            "en": "Indicator",
+            "uk": "Показник"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_AREA_HARVESTS_CROP_YIELD_INDICATOR(2.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "BREAKDOWN_CATEGORY",
+          "name": "Breakdown category",
+          "names": {
+            "en": "Breakdown category",
+            "uk": "Категорія розрізу"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_AREA_HARVESTS_CROP_YIELD_BREAKDOWN_CATEGORY(3.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "BREAKDOWN",
+          "name": "Breakdown",
+          "names": {
+            "en": "Breakdown",
+            "uk": "Розріз"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_AREA_HARVESTS_CROP_YIELD_BREAKDOWN(4.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "FARM_TYPE",
+          "name": "Farm type",
+          "names": {
+            "en": "Farm type",
+            "uk": "Вид господарства"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_TYPE_FARM(2.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "LAND_TYPE",
+          "name": "Land type",
+          "names": {
+            "en": "Land type",
+            "uk": "Тип землі"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_LAND_TYPE(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "SIZE_AREA",
+          "name": "Size area",
+          "names": {
+            "en": "Size area",
+            "uk": "Розмір площі"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_SIZE_AREA(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "AGE",
+          "name": "Perennial plantations age",
+          "names": {
+            "en": "Perennial plantations age",
+            "uk": "Вік багаторічних насаджень"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_PERENNIAL_PLANTATIONS_AGE(1.0+.0)"
+          }
+        }
+      ],
+      "isPartial": false
+    },
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-09-29T12:19:38.407930Z"
+        }
+      ],
+      "id": "CS_HISTORICAL_DATA_GLOBAL",
+      "name": "Historical data - global",
+      "names": {
+        "en": "Historical data - global",
+        "uk": "Історичні дані - загальні"
+      },
+      "descriptions": {},
+      "version": "3.2.0",
+      "agencyID": "SSSU",
+      "concepts": [
+        {
+          "annotations": [],
+          "id": "OBS_VALUE",
+          "name": "Observation value",
+          "names": {
+            "en": "Observation value",
+            "uk": "Значення cпостереження"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "Decimal"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "REGION",
+          "name": "Region",
+          "names": {
+            "en": "Region",
+            "uk": "Територіальний розріз"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_KATOTTG(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "TIME_PERIOD",
+          "name": "Time period",
+          "names": {
+            "en": "Time period",
+            "uk": "Період"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "ObservationalTimePeriod"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "FREQUENCY",
+          "name": "Frequency",
+          "names": {
+            "en": "Frequency",
+            "uk": "Періодичність"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_FREQ(2.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "CONFIDENTIALITY",
+          "name": "Confidentiality",
+          "names": {
+            "en": "Confidentiality",
+            "uk": "Конфіденційність"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_CONFIDENTIALITY_STATUSES(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "UNIT_OF_MEASURE",
+          "name": "Unit of measure",
+          "names": {
+            "en": "Unit of measure",
+            "uk": "Одиниця виміру"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_UNITS_OF_MEASURE(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NOTES",
+          "name": "Notes",
+          "names": {
+            "en": "Notes",
+            "uk": "Примітки"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "DSS_CODE",
+          "name": "State statistical observation code",
+          "names": {
+            "en": "State statistical observation code",
+            "uk": "Код ДСС"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "TERRITORIAL_COVERAGE",
+          "name": "Territorial coverage",
+          "names": {
+            "en": "Territorial coverage",
+            "uk": "Територіальний розріз"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "FREQUENCIES",
+          "name": "Frequency",
+          "names": {
+            "en": "Frequency",
+            "uk": "Періодичність"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "DSS_TYPE",
+          "name": "State statistical observation type",
+          "names": {
+            "en": "State statistical observation type",
+            "uk": "Вид ДСС"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "DYNAMICS",
+          "name": "Dynamics",
+          "names": {
+            "en": "Dynamics",
+            "uk": "Динаміка"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "UPDATED",
+          "name": "Updated",
+          "names": {
+            "en": "Updated",
+            "uk": "Оновлено"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NEXT_UPDATE",
+          "name": "Next update",
+          "names": {
+            "en": "Next update",
+            "uk": "Наступне оновлення"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "MAIN_INDICATORS",
+          "name": "Main indicators",
+          "names": {
+            "en": "Main indicators",
+            "uk": "Основні показники"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NOTES_DS",
+          "name": "Dataset notes",
+          "names": {
+            "en": "Dataset notes",
+            "uk": "Примітки набору даних"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NOTES_TS",
+          "name": "Timeseries notes",
+          "names": {
+            "en": "Timeseries notes",
+            "uk": "Примітки часового ряду"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NOTES_OBS",
+          "name": "Observation notes",
+          "names": {
+            "en": "Observation notes",
+            "uk": "Примітки спостереження"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String",
+              "isMultiLingual": true
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "SCALE",
+          "name": "Scaling",
+          "names": {
+            "en": "Scaling",
+            "uk": "Масштабування"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_UNIT_MULT_UA(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "DECIMALS_DISPLAYED",
+          "name": "Decimals displayed",
+          "names": {
+            "en": "Decimals displayed",
+            "uk": "Кількість десяткових знаків"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_DECIMALS(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "OBS_FLAG",
+          "name": "Observation flag",
+          "names": {
+            "en": "Observation flag",
+            "uk": "Спеціальне значення даних"
+          },
+          "coreRepresentation": {
+            "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SSSU:CL_OBS_FLAG(1.0+.0)"
+          }
+        },
+        {
+          "annotations": [],
+          "id": "UPDATED_IND",
+          "name": "Indicator update date",
+          "names": {
+            "en": "Indicator update date",
+            "uk": "Дата публікації показника"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String"
+            }
+          }
+        },
+        {
+          "annotations": [],
+          "id": "NEXT_UPDATE_IND",
+          "name": "Indicator next update date",
+          "names": {
+            "en": "Indicator next update date",
+            "uk": "Дата наступного оновлення показника"
+          },
+          "coreRepresentation": {
+            "format": {
+              "dataType": "String"
+            }
+          }
+        }
+      ],
+      "isPartial": false
+    }
+  ],
+  "dataStructures": [
+    {
+      "annotations": [
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2026-01-28T15:06:55.790210Z"
+        }
+      ],
+      "id": "DSD_AREA_HARVESTS_CROP_YIELD",
+      "name": "Areas, gross harvests and crop yield (2.03.07.03)",
+      "names": {
+        "en": "Areas, gross harvests and crop yield (2.03.07.03)",
+        "uk": "Площі, валові збори та урожайність сільськогосподарських культур (2.03.07.03)"
+      },
+      "descriptions": {},
+      "version": "18.0.0",
+      "agencyID": "SSSU",
+      "dataStructureComponents": {
+        "attributeList": {
+          "annotations": [],
+          "id": "AttributeDescriptor",
+          "metadataAttributeUsages": [],
+          "attributes": [
+            {
+              "annotations": [],
+              "id": "UNITS_OF_MEASURE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).UNIT_OF_MEASURE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              }
+            },
+            {
+              "annotations": [],
+              "id": "SCALE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).SCALE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              }
+            },
+            {
+              "annotations": [],
+              "id": "DECIMALS_DISPLAYED",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).DECIMALS_DISPLAYED",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              }
+            },
+            {
+              "annotations": [],
+              "id": "OBS_FLAG",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).OBS_FLAG",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "observation": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "NOTES_DS",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).NOTES_DS",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "NOTES_TS",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).NOTES_TS",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "dimensions": [
+                  "INDICATOR",
+                  "REGION",
+                  "BREAKDOWN_CATEGORY",
+                  "BREAKDOWN",
+                  "FARM_TYPE",
+                  "LAND_TYPE",
+                  "SIZE_AREA",
+                  "AGE",
+                  "FREQ"
+                ]
+              }
+            },
+            {
+              "annotations": [],
+              "id": "NOTES_OBS",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).NOTES_OBS",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "observation": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "DSS_CODE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).DSS_CODE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "TERRITORIAL_COVERAGE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).TERRITORIAL_COVERAGE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "FREQUENCIES",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).FREQUENCIES",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "DSS_TYPE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).DSS_TYPE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "DYNAMICS",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).DYNAMICS",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "UPDATED",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).UPDATED",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "NEXT_UPDATE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).NEXT_UPDATE",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            },
+            {
+              "annotations": [],
+              "id": "MAIN_INDICATORS",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).MAIN_INDICATORS",
+              "isMandatory": false,
+              "conceptRoles": [],
+              "attributeRelationship": {
+                "none": {}
+              }
+            }
+          ]
+        },
+        "dimensionList": {
+          "annotations": [],
+          "id": "DimensionDescriptor",
+          "dimensions": [
+            {
+              "annotations": [],
+              "id": "INDICATOR",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).INDICATOR",
+              "position": 0,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "REGION",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).REGION",
+              "position": 1,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "BREAKDOWN_CATEGORY",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).BREAKDOWN_CATEGORY",
+              "position": 2,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "BREAKDOWN",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).BREAKDOWN",
+              "position": 3,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "FARM_TYPE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).FARM_TYPE",
+              "position": 4,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "LAND_TYPE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).LAND_TYPE",
+              "position": 5,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "SIZE_AREA",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).SIZE_AREA",
+              "position": 6,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "AGE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_AREA_HARVESTS_CROP_YIELD(3.0+.0).AGE",
+              "position": 7,
+              "type": "Dimension",
+              "conceptRoles": []
+            },
+            {
+              "annotations": [],
+              "id": "FREQ",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).FREQUENCY",
+              "position": 8,
+              "type": "Dimension",
+              "conceptRoles": []
+            }
+          ],
+          "timeDimensions": [
+            {
+              "annotations": [],
+              "id": "TIME_PERIOD",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).TIME_PERIOD",
+              "localRepresentation": {
+                "format": {
+                  "dataType": "ObservationalTimePeriod"
+                }
+              },
+              "position": 9,
+              "type": "TimeDimension"
+            }
+          ]
+        },
+        "measureList": {
+          "annotations": [],
+          "id": "MeasureDescriptor",
+          "measures": [
+            {
+              "annotations": [],
+              "id": "OBS_VALUE",
+              "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SSSU:CS_HISTORICAL_DATA_GLOBAL(3.0+.0).OBS_VALUE",
+              "isMandatory": false,
+              "conceptRoles": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
